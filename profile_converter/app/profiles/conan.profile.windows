@@ -1,0 +1,8 @@
+include(default)
+
+[build_requires]
+cmake/3.31.4@conan2_remote/testing
+ninja/1.11.1@conan2_remote/stable
+swatt/2.9.2@conan2_remote/testing
+
+[env]

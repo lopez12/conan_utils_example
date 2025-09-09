@@ -1,0 +1,13 @@
+
+output_dir: "build"
+app_dir: "conan_upload/app"
+tools_dir: "${app_dir}/tools"
+
+remotes_login: True
+remotes_json_path: "${app_dir}/config/conan_remotes/remotes.json"
+
+export_packages: True
+
+upload_user: alopez 
+upload_channel: testing
+remote: conan2_remote

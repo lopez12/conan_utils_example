@@ -1,0 +1,17 @@
+
+output_dir: "build"
+app_dir: "conan_create/app"
+tools_dir: "${app_dir}/tools"
+
+create_user: alopez 
+create_channel: testing
+
+conanfile_multi_template: "${tools_dir}/conan_multi/conanfile_multi_template.py"
+
+export_packages: True
+
+remotes_login: True
+remotes_json_path: "${app_dir}/config/conan_remotes/remotes.json"
+remote: conan2_remote
+
+conan_upload: False

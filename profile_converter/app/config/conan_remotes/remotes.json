@@ -1,0 +1,9 @@
+{
+ "remotes": [
+  {
+   "name": "conan2_remote",
+   "url": "https://url.artifactory",
+   "verify_ssl": true
+  }
+ ]
+}

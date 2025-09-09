@@ -1,0 +1,34 @@
+[project]
+name = "conan_to_conan2_converter"
+version = "1.0.0"
+description = "This tool converts Conan 1 recipes to Conan 2 format."
+readme = "README.md"
+dependencies = [
+    #"conan>=2.19,<3.0",
+    "conan==1.51.2",
+    "pylint==2.14"
+]
+
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "setuptools",
+    "wheel",
+    "conan"
+]
+
+[[tool.mypy.overrides]]
+module = ["parameterized.*,conans.*"]
+ignore_missing_imports = true
+
+[tool.pylint.'MESSAGES CONTROL']
+disable = ["C0301"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["conan_create", "conan_upload", "profile_converter"]
